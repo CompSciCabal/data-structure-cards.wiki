@@ -1,5 +1,6 @@
-A list of all the concrete data structures.
+A list of all the concrete data structures. Possibly some general notes on them too, but note that the card details section contains notes pertaining specifically to concrete data structure cards as well. Note also that each card should have its own page, and this will just link to all of them.
 
+------------------------
 
 LINKED LIST
 
