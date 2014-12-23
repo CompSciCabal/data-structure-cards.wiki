@@ -1,0 +1,1 @@
+Ideas for different types of games that can be played with these cards. Ultimately this will probably be a list of other wiki pages, each with its own rule set.
