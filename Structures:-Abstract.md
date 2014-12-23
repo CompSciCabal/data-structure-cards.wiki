@@ -1,5 +1,7 @@
 A list of all the abstract data structures. Possibly some general notes on them too, but note that the card details section contains notes pertaining specifically to abstract data structure cards as well. Note also that each card should have its own page, and this will just link to all of them.
 
+------------------------
+
 STACK
 
 push: add to end
