@@ -12,6 +12,7 @@ Ideas for different types of games that can be played with these cards. Ultimate
 - [Hanabi](http://boardgamegeek.com/boardgame/98778/hanabi) - Restricted communication, cooperative set-collection
 - [Citadels](http://boardgamegeek.com/boardgame/478/citadels) or [Love Letter](http://boardgamegeek.com/boardgame/129622/love-letter) - Secret identity
 - [Parade](http://boardgamegeek.com/boardgame/56692/parade) - Trick taking
+- [Cardline](http://boardgamegeek.com/boardgame/130882/cardline-animals) - Sequence building, trivia
 
 ###### Maybes
 *These overlap with the above, or require a lot of things in addition to the cards, or play only small groups, but still worth a look if you're into card games*
